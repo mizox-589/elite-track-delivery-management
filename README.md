@@ -153,8 +153,7 @@ The application runs on `http://localhost:3000`.
 
 Developed as an academic team project (*Management de Projets SI*, Scrum methodology).  
 Original repository contributors preserved in Git history:
-- **Noureddine Zaroual (`Z4R0U4L`)** — Initial architecture, backend/frontend integration, repository setup
-- **Hamza (`mizox-589`)** — Portfolio transfer, documentation, and `.gitignore` configuration
+
 
 ## License
 
